@@ -84,5 +84,10 @@ async function transcribeOnPhone(clip, sampleRate, signal) {
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./service-worker.js").catch(() => {});
+    if (!navigator.connection?.saveData) {
+      setTimeout(() => {
+        navigator.serviceWorker.ready.then((registration) => registration.active?.postMessage("warm-audio")).catch(() => {});
+      }, 2500);
+    }
   });
 }
