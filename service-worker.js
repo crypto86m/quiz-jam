@@ -1,5 +1,5 @@
 const prefix = "quiz-jam-";
-const shellCache = prefix + "shell-a7af2f0f8bd8";
+const shellCache = prefix + "shell-0144e01907dc";
 const modelCache = prefix + "voice-v1";
 const locationInScope = (path) => new URL(path, self.registration.scope);
 const core = [

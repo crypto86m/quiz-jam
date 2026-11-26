@@ -1360,7 +1360,7 @@ function matchSpokenChoice(transcript, choices) {
 }
 
 function listenForAnswer() {
-  if (!micStream || micSession || answered || get("game").hidden || document.hidden) return;
+  if (!micStream || get("mic").getAttribute("aria-pressed") !== "true" || micSession || answered || get("game").hidden || document.hidden) return;
 
   const question = round[position];
   const showRetry = (message) => {
