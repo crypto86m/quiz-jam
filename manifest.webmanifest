@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Quiz Jam",
+  "short_name": "Quiz Jam",
+  "description": "An illustrated family trivia game.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ecefe9",
+  "theme_color": "#ecefe9",
+  "icons": [
+    { "src": "./quiz-jam-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./quiz-jam-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
